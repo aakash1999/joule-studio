@@ -1,0 +1,1 @@
+Slides for the SAP Joule Studio vs SAP Generative AI Developer video on YouTube (@peaceofcode). 20 slides, compared from SAP public pages. SAP names are used to describe the certifications; this is not an official SAP document.
